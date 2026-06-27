@@ -1,0 +1,31 @@
+# Kaggle/Colab dataset files
+PetImages/
+PetImages.zip
+label.csv
+train_data.csv
+val_data.csv
+test_data.csv
+
+# Model checkpoints and weights
+*.keras
+*.h5
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python environment and cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.local
+
+# OS specific files
+.DS_Store
+Thumbs.db
+desktop.ini
